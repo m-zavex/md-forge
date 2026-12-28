@@ -1,0 +1,39 @@
+# ==========================================
+# Python & Environment Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ==========================================
+# MD-Forge Temporary & Output Files
+# ==========================================
+# Temporary PDF page slices created during OCR
+*_tmp.pdf
+
+# Generated chapter folders and merged Markdown outputs
+*_chapters/
+Merged_Sources.md
+
+# (Optional) Uncomment if you don't want to track generated OCR PDFs:
+# *_ocr.pdf
+
+# ==========================================
+# IDE & Editor Configurations
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# Operating System Files
+# ==========================================
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
